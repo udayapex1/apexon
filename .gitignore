@@ -1,0 +1,6 @@
+*.iso
+*.md5
+*.qcow2
+target/
+custom-root/
+custom-disk/
