@@ -1,0 +1,13 @@
+[Unit]
+Description=APEXON OS Background Telemetry & Health Daemon
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/apexon-healthd
+Restart=always
+RestartSec=5
+Nice=10
+
+[Install]
+WantedBy=multi-user.target

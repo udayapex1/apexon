@@ -1,0 +1,25 @@
+headerbar {
+    background-color: #080c14;
+    color: #e2e8f0;
+    border-bottom: 1px solid #1e293b;
+    box-shadow: none;
+}
+
+headerbar:backdrop {
+    background-color: #060910;
+    color: #64748b;
+}
+
+window decoration {
+    border: 1px solid #00b8d4;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.75);
+}
+
+window decoration:backdrop {
+    border: 1px solid #1e293b;
+}
+
+selection {
+    background-color: #00b8d4;
+    color: #05080f;
+}

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=APEXON Control Center
+Comment=System Telemetry, Toolchain Audit & Performance Tuning
+Exec=/usr/local/bin/apexon-center
+Icon=/usr/share/icons/hicolor/128x128/apps/apexon-center.png
+Terminal=false
+Type=Application
+Categories=System;Settings;
+Keywords=apexon;control;system;telemetry;ports;

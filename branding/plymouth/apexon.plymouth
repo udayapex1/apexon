@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=APEXON Boot Splash
+Description=Minimalist Cyber-Cyan Boot Loader for APEXON OS
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/apexon
+ScriptFile=/usr/share/plymouth/themes/apexon/apexon.script

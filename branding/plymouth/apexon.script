@@ -1,0 +1,42 @@
+// Keep the boot screen understated. The stock wallpaper is installed for the
+// desktop; the boot screen uses the app icon at a fixed, modest size.
+Window.SetBackgroundTopColor(0.02, 0.03, 0.06);
+Window.SetBackgroundBottomColor(0.02, 0.03, 0.06);
+
+logo.image = Image("apexon-center.png");
+logo_width = 176;
+logo_height = Math.Int(logo.image.GetHeight() * logo_width / logo.image.GetWidth());
+logo.image = logo.image.Scale(logo_width, logo_height);
+logo.sprite = Sprite(logo.image);
+logo.sprite.SetX(Math.Int((Window.GetWidth() - logo_width) / 2));
+logo.sprite.SetY(Math.Int((Window.GetHeight() - logo_height) / 2) - 28);
+
+// Keep a modest progress indicator near the bottom edge on all screen sizes.
+bar_width = Math.Int(Window.GetWidth() / 4);
+if (bar_width > 420) bar_width = 420;
+if (bar_width < 220) bar_width = 220;
+bar_height = 6;
+bar_x = Math.Int((Window.GetWidth() - bar_width) / 2);
+bar_y = Math.Int(Window.GetHeight() * 0.88);
+
+progress_box.image = Image("progress-box.png");
+progress_box.image = progress_box.image.Scale(bar_width, bar_height);
+progress_box.sprite = Sprite(progress_box.image);
+progress_box.sprite.SetX(bar_x);
+progress_box.sprite.SetY(bar_y);
+
+progress_bar.original_image = Image("progress-bar.png");
+progress_bar.original_image = progress_bar.original_image.Scale(bar_width, bar_height);
+progress_bar.sprite = Sprite();
+progress_bar.sprite.SetX(bar_x);
+progress_bar.sprite.SetY(bar_y);
+
+fun progress_callback(duration, progress) {
+    if (progress_bar.original_image.GetWidth() > 0) {
+        new_width = Math.Int(progress_bar.original_image.GetWidth() * progress);
+        if (new_width < 2) new_width = 2;
+        progress_bar.image = progress_bar.original_image.Scale(new_width, bar_height);
+        progress_bar.sprite.SetImage(progress_bar.image);
+    }
+}
+Plymouth.SetBootProgressFunction(progress_callback);

@@ -1,0 +1,34 @@
+[org.gnome.desktop.interface]
+color-scheme='prefer-dark'
+gtk-theme='Yaru-viridian-dark'
+icon-theme='Yaru-viridian'
+accent-color='teal'
+font-name='Ubuntu Sans 10'
+monospace-font-name='JetBrains Mono 10'
+
+[org.gnome.desktop.background]
+picture-uri='file:///usr/share/backgrounds/apexon-default-wallpaper.jpg'
+picture-uri-dark='file:///usr/share/backgrounds/apexon-default-wallpaper.jpg'
+picture-options='zoom'
+
+[org.gnome.desktop.screensaver]
+picture-uri='file:///usr/share/backgrounds/apexon-default-wallpaper.jpg'
+
+[org.gnome.shell]
+favorite-apps=['org.gnome.Terminal.desktop', 'code.desktop', 'apexon-center.desktop', 'org.gnome.Nautilus.desktop', 'firefox.desktop']
+
+[org.gnome.shell.extensions.dash-to-dock]
+dock-position='BOTTOM'
+dock-fixed=false
+autohide=true
+intellihide=true
+extend-height=false
+dash-max-icon-size=38
+transparency-mode='FIXED'
+background-color='#060911'
+background-opacity=0.85
+custom-theme-shrink=true
+running-indicator-style='DOTS'
+
+[org.gnome.shell.extensions.ding]
+show-home=false
